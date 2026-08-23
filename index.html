@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Omar Elemary — AI that plans, acts, and shows its receipts</title>
+    <meta
+      name="description"
+      content="Omar Elemary is an agentic AI engineer in Cairo building systems that plan, use tools, retrieve evidence, and cite their sources instead of guessing."
+    />
+    <meta name="author" content="Omar Elemary" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://omar-elemary.tech/" />
+    <meta property="og:title" content="Omar Elemary — AI that plans, acts, and shows its receipts" />
+    <meta
+      property="og:description"
+      content="Agentic AI, RAG, and Python engineering. Computer Science at Ain Shams University, Cairo."
+    />
+    <meta property="og:image" content="/img/omar.jpg" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Bangers&family=Comic+Neue:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Applied before first paint so the saved theme and style render without a flash.
+      (function () {
+        var root = document.documentElement
+        try {
+          var theme = localStorage.getItem('theme')
+          var dark = theme ? theme === 'dark' : !window.matchMedia('(prefers-color-scheme: light)').matches
+          root.classList.toggle('dark', dark)
+          root.classList.remove('style-comic')
+        } catch (e) {
+          root.classList.add('dark')
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
