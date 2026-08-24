@@ -19,7 +19,7 @@ export const profile = {
   whatsapp: 'https://wa.me/201127683199',
   github: 'https://github.com/Omar-Elemary',
   linkedin: 'https://www.linkedin.com/in/omar-elemaryy/',
-  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf`,
+  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf?v=2`,
   availability: 'Open to agentic AI and data science roles',
 }
 
