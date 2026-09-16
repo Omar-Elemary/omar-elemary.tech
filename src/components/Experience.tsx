@@ -13,8 +13,8 @@ export function Experience() {
     <Section
       id="work"
       index="03"
-      title="Internships and applied training"
-      standfirst="Computer vision at Orange, mobile engineering at Nile University, NTI × Huawei AI, banking data science, applied AI development, IoT, and analytics."
+      title="Work, fellowships, and training"
+      standfirst="UN climate-finance research, product engineering at EgyCon, then internships and programmes across mobile, computer vision, banking data science, and applied AI."
       alt
       band={<PhotoStrip slides={eventSlides} label="Training and internship photos" />}
     >

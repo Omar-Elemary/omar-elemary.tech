@@ -9,7 +9,7 @@ export function Extracurricular() {
       id="extracurricular"
       index="07"
       title="Extracurricular"
-      standfirst="Leadership roles outside internships: employer relations, event operations, and organisational data."
+      standfirst="Founding Dijkstra Crew, then employer relations, event operations, and organisational data."
       alt
       band={<PhotoStrip slides={extracurricularSlides} label="Extracurricular photos" />}
     >

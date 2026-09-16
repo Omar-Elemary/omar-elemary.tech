@@ -5,12 +5,12 @@
 
 export const profile = {
   name: 'Omar Elemary',
-  role: 'Agentic AI Engineer',
+  role: 'AI & Software Engineer',
   /** Rendered as display type; text inside <em> picks up the accent colour. */
   headline: 'I build AI that plans, acts, and <em>shows its receipts.</em>',
   pitch:
     'Most AI demos answer a question and stop there. I build the other kind: systems that break a goal into steps, call real tools, pull real evidence, and hand you an answer you can trace back to its source.',
-  bio: 'Computer Science at Ain Shams University, Cairo. Internships across AI product work, banking data science, and applied ML. Currently deep in multi-agent orchestration and retrieval.',
+  bio: 'Computer Science at Ain Shams University, Cairo. AI Research Fellow at the United Nations on climate-finance RAG, software engineer at EgyCon, and internships across AI product work, banking data science, and applied ML.',
   photo: `${import.meta.env.BASE_URL}img/Gemini_Generated_Image_l6fn4el6fn4el6fn-modified.png`,
   photoAlt: 'Portrait of Omar Elemary',
   location: 'Cairo, Egypt',
@@ -19,8 +19,8 @@ export const profile = {
   whatsapp: 'https://wa.me/201127683199',
   github: 'https://github.com/Omar-Elemary',
   linkedin: 'https://www.linkedin.com/in/omar-elemaryy/',
-  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf?v=2`,
-  availability: 'Open to agentic AI and data science roles',
+  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf?v=3`,
+  availability: 'Open to agentic AI, software engineering, and data science roles',
 }
 
 export const navSections = [
@@ -37,8 +37,8 @@ export const navSections = [
 /** Short facts shown as an inline row under the hero. */
 export const heroFacts = [
   { value: 'Top 5', label: 'worldwide, HERE Geospatial AI Hackathon' },
-  { value: '8', label: 'AI and data programmes' },
-  { value: '2027', label: 'B.Sc. Computer Science, Ain Shams' },
+  { value: '2nd', label: 'IECC Competition, Nile University' },
+  { value: 'Finalist', label: 'DevOps Day 2026 Hackathon' },
 ]
 
 /** The agentic pipeline rendered as a stepper in the Approach section. */
@@ -93,7 +93,29 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    role: 'Mobile Development Trainee',
+    role: 'AI Research Fellow',
+    org: 'United Nations — Cairo, Egypt',
+    period: 'Jul 2026 — Present',
+    summary: 'Leading AI fellows on a climate-finance agent that has to cite what it retrieved.',
+    bullets: [
+      'Led a team of AI fellows developing a Climate Finance RAG Agent.',
+      'Built hybrid retrieval with pgvector, BM25, reciprocal rank fusion, and reranking.',
+      'Developed multi-agent workflows with LangGraph, memory, tools, and LLM evaluation.',
+    ],
+  },
+  {
+    role: 'Software Engineer',
+    org: 'EgyCon — Cairo, Egypt',
+    period: 'Jun 2026 — Present',
+    summary: 'Maps you can actually edit: full-stack spatial tools in a live event product.',
+    bullets: [
+      'Built full-stack interactive mapping and spatial editing across frontend and backend.',
+      'Designed dynamic map creation, editing, and persistence workflows.',
+      'Collaborated with software and game-development engineers in a multidisciplinary team.',
+    ],
+  },
+  {
+    role: 'Software Engineering Intern',
     org: 'Nile University — Gig Skill Boost',
     period: 'Mar — Jun 2026',
     summary: 'A six-month software engineering track: React Native, a real team codebase, and shipping screens.',
@@ -118,7 +140,7 @@ export const experience: Experience[] = [
   {
     role: 'HCIA-AI Certification Program',
     org: 'NTI × Huawei Egyptian Talents Academy',
-    period: 'Nov — Dec 2025',
+    period: 'Nov 2025 — Jan 2026',
     summary: 'Eighty hours of applied AI, a 95% score, and a graduation project that had to hold up.',
     bullets: [
       'Completed the 80-hour HCIA-AI programme covering machine learning, deep learning, and applied AI.',
@@ -128,8 +150,8 @@ export const experience: Experience[] = [
     ],
   },
   {
-    role: 'AI Business Analyst Intern',
-    org: 'Hams.ai',
+    role: 'Data Science Intern',
+    org: 'Hams.ai — Jeddah, Saudi Arabia',
     period: 'Aug — Nov 2025',
     summary: 'Sat between the business and the model, turning fuzzy asks into buildable AI requirements.',
     bullets: [
@@ -154,21 +176,20 @@ export const experience: Experience[] = [
     ],
   },
   {
-    role: 'Applied AI Development Trainee',
+    role: 'Advanced Applied AI Trainee',
     org: 'Information Technology Institute (ITI)',
-    period: 'Aug — Sep 2025',
+    period: '2026',
     summary: 'An intensive sprint from model training through to a deployed endpoint.',
     bullets: [
-      'Intensive training across machine learning, deep learning, computer vision, NLP, and LLMs.',
-      'Built and evaluated models with TensorFlow, PyTorch, and Scikit-learn.',
-      'Took AI applications end to end: preprocessing, training, evaluation, and FastAPI deployment.',
-      'Applied the work to real datasets rather than curated toy problems.',
+      'Built solutions using LLMs, AI agents, NLP, computer vision, and RAG.',
+      'Developed models and applications with PyTorch, TensorFlow, and FastAPI.',
+      'Took AI applications end to end: preprocessing, training, evaluation, and deployment.',
     ],
   },
   {
     role: 'IoT Trainee',
     org: 'National Telecommunication Institute (NTI)',
-    period: 'Jul — Aug 2025',
+    period: 'Jun — Aug 2025',
     summary: 'Where the data comes from a sensor instead of a CSV.',
     bullets: [
       'Built IoT applications involving sensors, embedded systems, and real-time acquisition.',
@@ -179,12 +200,50 @@ export const experience: Experience[] = [
   {
     role: 'Data Analyst Trainee',
     org: 'Digital Egypt Pioneers Initiative (DEPI)',
-    period: 'Jun — Aug 2024',
+    period: 'May — Nov 2024',
     summary: 'The foundation: SQL, statistics, and learning to make a chart say something.',
     bullets: [
-      'Comprehensive training in data analysis, SQL, Python, statistics, and visualisation.',
+      'Applied SQL and Python for data cleaning, exploratory analysis, and statistics.',
       'Performed exploratory analysis, feature engineering, and predictive modelling on real datasets.',
       'Built Tableau dashboards to communicate business insight clearly.',
+    ],
+  },
+  {
+    role: 'Data Analytics Bootcamp',
+    org: 'EYouth',
+    period: 'Feb — May 2025',
+    summary: 'A structured pass through analytics: clean the table, then make the chart argue.',
+    bullets: [
+      'Completed a data analytics bootcamp covering SQL, Python, and visualisation.',
+      'Practiced cleaning, exploratory analysis, and dashboarding on business datasets.',
+    ],
+  },
+  {
+    role: 'Incubated Entrepreneur',
+    org: 'RFT Program — Plan International',
+    period: 'Jun — Aug 2025',
+    summary: 'An incubation track beside the engineering: idea, customer, and how you ship.',
+    bullets: [
+      'Completed the incubated entrepreneur track with Plan International.',
+      'Worked the product and venture loop alongside the technical build.',
+    ],
+  },
+  {
+    role: 'Creativity and Innovation in Entrepreneurship Scholar',
+    org: 'UNESCO',
+    period: 'Apr — Jul 2025',
+    summary: 'A scholarship track on turning a technical idea into something someone would fund.',
+    bullets: [
+      'Completed the UNESCO scholarship on creativity and innovation in entrepreneurship.',
+    ],
+  },
+  {
+    role: 'InnovEgypt Program',
+    org: 'TIEC & ITIDA',
+    period: 'Aug 2025',
+    summary: 'Innovation in business: the non-code half of getting a product out the door.',
+    bullets: [
+      'Completed the InnovEgypt programme on innovation and business with TIEC and ITIDA.',
     ],
   },
 ]
@@ -226,15 +285,70 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: 'EventOS',
+    year: '2026',
+    tagline: 'Agents plan the event; Python decides when they run',
+    description:
+      'Solo-built end to end. A multi-agent event planner with a policy layer in front of the graph. The LLM interprets messy briefs; Python owns ASK / CONFIRM / RUN / DECIDE so agents cannot fire until you hit proceed. Venue, vendor, budget, schedule, logistics, and a critic loop, plus what-if simulation on a copy of the plan.',
+    stack: ['Python', 'LangGraph', 'FastAPI', 'React', 'SQLAlchemy'],
+    tags: ['Agentic AI', 'Backend', 'Web'],
+    url: 'https://github.com/Omar-Elemary/EventOS',
+    liveUrl: 'https://eventos-one-lilac.vercel.app',
+    featured: true,
+  },
+  {
     name: 'Argus',
     year: '2026',
     tagline: 'Blockchain forensics that cite their sources',
     description:
-      'A read-only investigation pipeline that pulls Ethereum data, analyses wallet activity, and writes deliberately cautious reports where every finding points at a concrete evidence record. No confident nonsense.',
+      'Solo-built end to end. A read-only investigation pipeline that pulls Ethereum data, analyses wallet activity, and writes deliberately cautious reports where every finding points at a concrete evidence record. No confident nonsense.',
     stack: ['Python', 'LangGraph', 'Web3.py', 'FastAPI', 'pytest'],
     tags: ['Agentic AI', 'Backend'],
     url: 'https://github.com/Omar-Elemary/Argus',
     featured: true,
+  },
+  {
+    name: 'FixIt',
+    year: '2026',
+    tagline: 'Appliance diagnosis that has to show its homework',
+    description:
+      'Solo-built end to end. A bilingual Arabic/English AI repair assistant for household appliances: symptoms and photos in, a cited diagnosis out. Computer vision on the unit, display, error code, or damage, fused with RAG over manuals. Ranked causes, confidence, and safety checks — repair steps only when evidence supports them and the risk is low.',
+    stack: ['Python', 'TypeScript', 'Computer vision', 'RAG', 'FastAPI', 'Docker'],
+    tags: ['Agentic AI', 'Computer vision', 'Backend'],
+    url: 'https://github.com/Omar-Elemary/fixit',
+    featured: true,
+  },
+  {
+    name: 'Fellows',
+    year: '2026',
+    tagline: 'Hire AI employees into a real company OS',
+    description:
+      'Solo-built end to end. An AI company operating system: found a company, hire AI employees, give them roles, tools, permissions, and work. LangGraph runs plan, delegate, execute, review with budgets and permissions enforced in code. A 3D office only plays what the backend actually did — if nobody worked, the floor stays quiet.',
+    stack: ['Next.js', 'FastAPI', 'PostgreSQL', 'Redis', 'LangGraph', 'TypeScript'],
+    tags: ['Agentic AI', 'Backend', 'Web'],
+    url: 'https://github.com/Omar-Elemary/Fellows',
+    featured: true,
+  },
+  {
+    name: 'Climate Finance AI Agent',
+    year: '2026',
+    tagline: 'Climate answers argued by specialists, not one voice',
+    description:
+      'A grounded climate-finance system built week by week: hybrid RAG over IPCC and related sources, a persona-agnostic agent with tools and memory, then a multi-agent discussion graph with opinion and agreement analytics instead of a single smoothed answer.',
+    stack: ['Python', 'pgvector', 'BM25', 'LangGraph', 'Gemini'],
+    tags: ['Agentic AI', 'Backend'],
+    url: 'https://github.com/Omar-Elemary/climate-finance-ai-agent',
+    featured: true,
+  },
+  {
+    name: 'Esteshary AI',
+    year: '2026',
+    tagline: 'Egyptian law answers that refuse to invent articles',
+    description:
+      'A bilingual Arabic/English RAG assistant for Egyptian employment law. Article-aware chunking, deterministic citations from Chroma metadata, and a non-generative validator that returns a canonical not-found instead of hallucinating statutes.',
+    stack: ['Python', 'FastAPI', 'ChromaDB', 'Streamlit', 'Groq'],
+    tags: ['Agentic AI', 'Backend'],
+    url: 'https://github.com/Omar-Elemary/Esteshary-AI',
   },
   {
     name: 'Cerebra AI',
@@ -282,8 +396,10 @@ export const projects: Project[] = [
     tagline: 'Book a court without the group chat',
     description:
       'A court-booking prototype from a build-a-thon: find a slot, lock it, pay, show up. Dark UI, live availability, and a booking flow built under a time box.',
-    stack: ['Product design', 'Web'],
+    stack: ['TypeScript', 'React', 'Web'],
     tags: ['Web', 'Backend'],
+    url: 'https://github.com/Omar-Elemary/yallaPadel',
+    liveUrl: 'https://yalla-padel-ashen.vercel.app',
   },
   {
     name: 'Music Player',
@@ -309,12 +425,17 @@ export const skillGroups: SkillGroup[] = [
     icon: 'Bot',
     items: [
       'LangGraph',
+      'LangChain',
+      'CrewAI',
+      'Google ADK',
       'Multi-agent systems',
       'RAG',
+      'MCP',
+      'Tool calling',
+      'LLM orchestration',
       'Retrieval workflows',
       'Context engineering',
       'Evidence grounding',
-      'Tool calling',
       'Structured outputs',
       'Agent memory',
       'Human-in-the-loop',
@@ -347,6 +468,12 @@ export const skillGroups: SkillGroup[] = [
       'Grounded generation',
       'Output validation',
       'Provider abstraction',
+      'Embeddings',
+      'Vector search',
+      'Hybrid search',
+      'Reranking',
+      'pgvector',
+      'ChromaDB',
       'Evaluation',
       'Guardrails',
     ],
@@ -357,6 +484,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       'FastAPI',
       'Pydantic',
+      'PostgreSQL',
       'Node.js',
       'Express',
       'REST',
@@ -399,7 +527,7 @@ export const skillGroups: SkillGroup[] = [
   {
     area: 'DevOps and platforms',
     icon: 'Container',
-    items: ['Git', 'GitHub Actions', 'Docker', 'Azure', 'Linux', 'Jupyter', 'MLflow'],
+    items: ['Git', 'GitHub Actions', 'Docker', 'CI/CD', 'Azure', 'GCP', 'Linux', 'MLflow', 'DVC', 'Hugging Face Spaces', 'Model serving', 'Jupyter'],
   },
   {
     area: 'Geospatial and IoT',
@@ -413,7 +541,7 @@ export const education = {
   school: 'Ain Shams University',
   period: '2023 — 2027',
   coursework:
-    'Data structures, algorithms, database systems, statistics, business analytics, data mining, machine learning, linear algebra.',
+    'Data structures, algorithms, database systems, statistics, business analytics, data mining, machine learning, linear algebra, cryptography, abstract algebra, number theory.',
 }
 
 const asset = (path: string) =>
@@ -427,6 +555,16 @@ export type Leadership = {
 }
 
 export const leadership: Leadership[] = [
+  {
+    role: 'Founder & Team Captain',
+    org: 'Dijkstra Crew',
+    period: '2025 — Present',
+    bullets: [
+      'Founded and lead Dijkstra Crew, a multidisciplinary engineering team building AI and software for hackathons and international competitions.',
+      'Head-hunted technical talent across developers, AI engineers, and specialists with complementary skills.',
+      'Led the team across 10+ hackathons and international competitions: formation, technical direction, project strategy, and execution.',
+    ],
+  },
   {
     role: 'Employer Relations Team Leader',
     org: "ASU Career Center, Career EXPO '26",
@@ -515,7 +653,7 @@ export const certificateSlides: PhotoSlide[] = asSlides(
 
 export const contact = {
   headline: 'Got a system that needs to <em>think for itself?</em>',
-  body: 'I am open to agentic AI, machine learning, and data science roles, and always up for collaborating on open-source agentic AI, RAG, and MLOps work. The fastest way to reach me is WhatsApp.',
+  body: 'I am open to agentic AI, software engineering, machine learning, and data science roles, and always up for collaborating on open-source agentic AI, RAG, and MLOps work. The fastest way to reach me is WhatsApp.',
 }
 
 /**
