@@ -14,7 +14,7 @@ export function Experience() {
       id="work"
       index="03"
       title="Work, fellowships, and training"
-      standfirst="UN climate-finance research, product engineering at EgyCon, then internships and programmes across mobile, computer vision, banking data science, and applied AI."
+      standfirst="FinTech proofs of concept at Finaira.ai, UN climate-finance research, product engineering at EgyCon, then internships and programmes across mobile, computer vision, banking data science, and applied AI."
       alt
       band={<PhotoStrip slides={eventSlides} label="Training and internship photos" />}
     >

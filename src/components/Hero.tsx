@@ -114,7 +114,7 @@ export function Hero() {
         {/* Facts: rule-separated in editorial, individual inked panels in comic. */}
         <motion.dl
           {...rise(0.34)}
-          className="mt-12 grid gap-x-10 gap-y-5 border-t border-border pt-7 sm:mt-20 sm:grid-cols-3 sm:gap-y-6 sm:pt-8 comic:border-t-0 comic:pt-0"
+          className="mt-12 grid gap-x-10 gap-y-5 border-t border-border pt-7 sm:mt-20 sm:grid-cols-2 sm:gap-y-6 sm:pt-8 comic:border-t-0 comic:pt-0"
         >
           {heroFacts.map((fact) => (
             <div

@@ -10,7 +10,7 @@ export const profile = {
   headline: 'I build AI that plans, acts, and <em>shows its receipts.</em>',
   pitch:
     'Most AI demos answer a question and stop there. I build the other kind: systems that break a goal into steps, call real tools, pull real evidence, and hand you an answer you can trace back to its source.',
-  bio: 'Computer Science at Ain Shams University, Cairo. AI Research Fellow at the United Nations on climate-finance RAG, software engineer at EgyCon, and internships across AI product work, banking data science, and applied ML.',
+  bio: 'Computer Science at Ain Shams University, Cairo. AI Engineer at Finaira.ai on FinTech proofs of concept, AI Research Fellow at the United Nations on climate-finance RAG, software engineer at EgyCon, and internships across AI product work, banking data science, and applied ML.',
   photo: `${import.meta.env.BASE_URL}img/Gemini_Generated_Image_l6fn4el6fn4el6fn-modified.png`,
   photoAlt: 'Portrait of Omar Elemary',
   location: 'Cairo, Egypt',
@@ -19,7 +19,7 @@ export const profile = {
   whatsapp: 'https://wa.me/201127683199',
   github: 'https://github.com/Omar-Elemary',
   linkedin: 'https://www.linkedin.com/in/omar-elemaryy/',
-  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf?v=3`,
+  resume: `${import.meta.env.BASE_URL}Omar-Elemary-Resume.pdf?v=4`,
   availability: 'Open to agentic AI, software engineering, and data science roles',
 }
 
@@ -36,6 +36,7 @@ export const navSections = [
 
 /** Short facts shown as an inline row under the hero. */
 export const heroFacts = [
+  { value: 'Winner', label: 'NASA Space Apps 2026, Global Nominee' },
   { value: 'Top 5', label: 'worldwide, HERE Geospatial AI Hackathon' },
   { value: '2nd', label: 'IECC Competition, Nile University' },
   { value: 'Finalist', label: 'DevOps Day 2026 Hackathon' },
@@ -93,10 +94,21 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    role: 'AI Engineer',
+    org: 'Finaira.ai — Cairo, Egypt',
+    period: 'Oct 2026 — Present',
+    summary: 'FinTech proofs of concept: agentic workflows used to test a financial idea before it becomes a product.',
+    bullets: [
+      'Built FinTech proofs of concept with agentic AI, LLMs, intelligent automation, and tool-using workflows to explore and validate new financial technology solutions.',
+      'Conducted AI research and development in Services Engineering on multi-agent systems, LLM orchestration, evaluation, and reliability engineering.',
+      'Designed and built end-to-end internal AI products, turning business requirements into working systems across AI engineering, backend development, and LLM integration.',
+    ],
+  },
+  {
     role: 'AI Research Fellow',
     org: 'United Nations — Cairo, Egypt',
-    period: 'Jul 2026 — Present',
-    summary: 'Leading AI fellows on a climate-finance agent that has to cite what it retrieved.',
+    period: 'Jul — Oct 2026',
+    summary: 'Led AI fellows on a climate-finance agent that has to cite what it retrieved.',
     bullets: [
       'Led a team of AI fellows developing a Climate Finance RAG Agent.',
       'Built hybrid retrieval with pgvector, BM25, reciprocal rank fusion, and reranking.',
@@ -169,7 +181,7 @@ export const experience: Experience[] = [
     summary: 'Real financial data, real constraints, and models that had to justify themselves.',
     bullets: [
       'Collected, cleaned, and analysed financial and customer datasets with Python and SQL.',
-      'Ran preprocessing, exploratory analysis, and feature engineering to get data model-ready.',
+      'Ran exploratory analysis, preprocessing, and feature engineering to get data model-ready, including customer segmentation.',
       'Explored customer behaviour and business trends through visualisation and statistical analysis.',
       'Built predictive models in Scikit-learn to support decision-making.',
       'Shipped interactive Tableau dashboards so the findings outlived the notebook.',
@@ -365,7 +377,7 @@ export const projects: Project[] = [
     year: '2026',
     tagline: 'Catching attacks in traffic that is 99% ordinary',
     description:
-      'A deep-learning intrusion detection system on CICIDS2017. The interesting part is not the network, it is the class imbalance: SMOTE, feature selection, calibration, and per-class evaluation so rare attacks do not get averaged away.',
+      'A deep-learning intrusion detection system on CICIDS2017: 10 attack types across 2.2M+ network records. The interesting part is not the network, it is the class imbalance: SMOTE, feature selection, calibration, and per-class evaluation so rare attacks do not get averaged away.',
     stack: ['TensorFlow', 'Scikit-learn', 'SMOTE', 'Jupyter'],
     tags: ['Machine learning'],
     url: 'https://github.com/Omar-Elemary/-HCIA-AI-NTI-Huawei-Graduation-Project-Network-Cyberattack-Ai-intrusion-Detector',
@@ -540,6 +552,7 @@ export const education = {
   degree: 'B.Sc. Computer Science',
   school: 'Ain Shams University',
   period: '2023 — 2027',
+  gpa: '3.0',
   coursework:
     'Data structures, algorithms, database systems, statistics, business analytics, data mining, machine learning, linear algebra, cryptography, abstract algebra, number theory.',
 }
@@ -616,6 +629,10 @@ export const eventSlides: PhotoSlide[] = asSlides('photos/Trainings And internsh
   'IMG-20251016-WA0124.jpg',
   'photo_5771578994150018998_y.jpg',
   '1786890622689.jpg',
+  'dev-days-egypt.jpg',
+  'finaira-team.jpg',
+  'nasa-space-apps-award.jpg',
+  'nasa-space-apps-team.jpg',
 ])
 
 /** Extracurricular stills for the leadership section strip. */
@@ -634,6 +651,8 @@ export const extracurricularSlides: PhotoSlide[] = asSlides('photos/Extracurricu
 export const certificateSlides: PhotoSlide[] = asSlides(
   'credentials',
   [
+    'iti-ai-ml-foundations-2.jpg',
+    'qubeterra-agentic-ai-agents.jpg',
     'here-hackathon.jpg',
     'unesco-educuality.jpg',
     'Depi.png',

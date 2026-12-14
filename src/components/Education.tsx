@@ -15,6 +15,8 @@ export function Education() {
             {education.school}
             <span className="mx-2 text-fg-subtle">·</span>
             <span className="text-sm tabular-nums">{education.period}</span>
+            <span className="mx-2 text-fg-subtle">·</span>
+            <span className="text-sm tabular-nums">GPA {education.gpa}</span>
           </p>
           <p className="mt-4 text-sm leading-relaxed text-fg-muted">{education.coursework}</p>
         </div>
